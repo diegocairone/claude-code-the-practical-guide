@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/diego.cairone/Devspace/git-repos/local/claude-code-the-practical-guide -not -path */node_modules/* -type f -o -not -path */node_modules/* -type d)",
+      "mcp__context7__resolve-library-id",
+      "Bash(ls -la /Users/diego.cairone/Devspace/git-repos/local/claude-code-the-practical-guide/app/notes/[id])",
+      "Bash(ls -la /Users/diego.cairone/Devspace/git-repos/local/claude-code-the-practical-guide/app/p/[slug])",
+      "WebFetch(domain:www.better-auth.com)",
+      "WebSearch",
+      "Bash(jq .sources[0])",
+      "Bash(grep -r import.*Database.*from.*bun /Users/diego.cairone/Devspace/git-repos/local/claude-code-the-practical-guide/node_modules/better-auth*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s https://api.github.com/repos/better-auth/better-auth/contents/docs/content/docs/adapters)",
+      "Bash(python3 -c \"import sys,json; [print\\(x[''''name'''']\\) for x in json.load\\(sys.stdin\\)]\" 2)",
+      "Bash(/dev/null curl:*)",
+      "Bash(python3 -c \"import sys,json; [print\\(x[''''name'''']\\) for x in json.load\\(sys.stdin\\)]\")",
+      "WebFetch(domain:better-auth.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:gist.github.com)",
+      "WebFetch(domain:tiptap.dev)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_fill_form",
+      "mcp__plugin_playwright_playwright__browser_type",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_console_messages",
+      "Bash(ls:*)"
+    ]
+  },
+  "sandbox": {
+    "enabled": false,
+    "autoAllowBashIfSandboxed": false
+  }
+}
